@@ -15,6 +15,10 @@ body.light{--bg:#f6f8fc;--surface:#fff;--surface2:#edf2f8;--text:#172238;--muted
 }
 
 .avatar-card {
+    width: 260px;
+    height: 300px;
     position: relative;
     overflow: hidden;
+    border-radius: 20px;
+    margin: auto;
 }
