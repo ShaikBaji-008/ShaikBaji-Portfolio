@@ -4,8 +4,8 @@ body.light{--bg:#f6f8fc;--surface:#fff;--surface2:#edf2f8;--text:#172238;--muted
 @media(max-width:850px){.nav-links{gap:13px}.nav-links a{font-size:.75rem}.hero-grid{gap:20px}.hero-visual{transform:scale(.88)}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.timeline-item{grid-template-columns:150px 1fr}}
 @media(max-width:650px){.container{width:min(100% - 34px,540px)}.site-header{height:66px}.menu-toggle{display:block;margin-left:auto;margin-right:10px}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--surface);padding:18px 25px 24px;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.nav-links.open{display:flex}.nav-links a{font-size:.9rem}.hero{min-height:auto}.hero-grid{grid-template-columns:1fr;padding-top:75px;padding-bottom:90px}.hero h1{font-size:4.3rem}.hero-visual{height:340px;transform:scale(.82);margin-top:-5px}.hero-meta{gap:20px}.hero-meta span{font-size:.67rem}.scroll-cue{bottom:20px}.section{padding:75px 0}.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.about-mark{min-height:200px}.skills-grid,.projects-grid,.education-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px;padding-left:25px;padding-bottom:32px}.timeline-date{padding:0}.contact-card{padding:5px 16px}.footer-inner{flex-direction:column;align-items:flex-start;gap:3px}.footer p{margin:4px 0}.section-heading{margin-bottom:32px}}
 .profile-photo {
-    width: 220px;
-    height: 260px;
+    width: 300px;
+    height: 325px;
     object-fit: cover;
     border-radius: 20px;
     position: absolute;
